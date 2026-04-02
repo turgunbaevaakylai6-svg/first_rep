@@ -1,0 +1,48 @@
+<script type="text/javascript">
+    let university = [
+  {
+    faculty: "IT",
+    students: [
+      {name: "Аида", score: 88},
+      {name: "Айжан", score: 95},
+      {name: "Аяна", score: 72}
+    ]
+  },
+  {
+    faculty: "Экономика",
+    students: [
+      {name: "Айлара", score: 99},
+      {name: "Айсалкын", score: 63},
+      {name: "Элида", score: 81}
+    ]
+  },
+  {
+    faculty: "МФТИТ",
+    students: [
+      {name: "Орунтай", score: 70},
+      {name: "Мухамедали", score: 44},
+      {name: "Азизбек", score: 90}
+    ]
+  },
+  {
+    faculty: "Медицина",
+    students: [
+      {name: "Асылзат", score: 70},
+      {name: "Сайкал", score: 50},
+      {name: "Айжан", score: 90}
+    ]
+  }
+]
+
+for (let i = 0; i < university.length; i++) {
+  let sum = 0;
+  let students = university[i].students;
+
+  for (let j = 0; j < students.length; j++) {
+    sum += students[j].score;
+  }
+
+  let ort = sum / students.length;
+  console.log(university[i].faculty + " = " + ort);
+}
+</script>>-
